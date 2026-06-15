@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Pagina Escolar</title>
+    <style>
+        /* Esto es para que tu página no se vea fea ni aburrida */
+        body { font-family: sans-serif; margin: 30px; background-color: #f0f4f2; color: #222; }
+        header { background-color: #004d40; color: white; padding: 15px; text-align: center; border-radius: 5px; }
+        .cuadro { background-color: white; padding: 20px; margin-top: 15px; border-radius: 5px; border: 1px solid #ccc; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #aaa; padding: 8px; text-align: left; }
+        th { background-color: #e0f2f1; }
+    </style>
+</head>
+<body>
+
+    <!-- Título principal de la página -->
+    <header>
+        <h1>Mi Perfil Escolar</h1>
+    </header>
+
+    <!-- CUADRO 1: Tus datos personales -->
+    <div class="cuadro">
+        <h2>Información del Estudiante</h2>
+        <p><strong>Nombre completo:</strong> Cristian Jesus Escalera Palma</p>
+        <p><strong>Edad:</strong> 15 años</p>
+        <p><strong>Plantel:</strong> CONALEP Tepezalá</p>
+        <p><strong>Grado:</strong> Segundo semestre</p>
+        <p><strong>Grupo:</strong> 202</p>
+    </div>
+
+    <!-- CUADRO 2: Lista de materias (con puntitos) -->
+    <div class="cuadro">
+        <h2>Módulos en Curso</h2>
+        <p>Asignaturas de este semestre organizadas en una lista:</p>
+        <ul>
+            <li>Desarrollo de Aplicaciones Web (Hospedaje Básico)</li>
+            <li>Manejo de Componentes de Computadora</li>
+            <li>Procesamiento de Información por Medios Digitales</li>
+            <li>Comunicación en Ámbitos Escolar y Profesional</li>
+        </ul>
+    </div>
+
+    <!-- CUADRO 3: Tu horario (en una tabla organizada) -->
+    <div class="cuadro">
+        <h2>Horario de Clases</h2>
+        <p>Distribución de módulos en formato de tabla:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>07:00 - 08:40</td>
+                    <td>Aplicaciones Web</td>
+                    <td>Medios Digitales</td>
+                    <td>Aplicaciones Web</td>
+                </tr>
+                <tr>
+                    <td>08:40 - 10:20</td>
+                    <td>Componentes Hardware</td>
+                    <td>Comunicación Profesional</td>
+                    <td>Componentes Hardware</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- El texto chiquito de hasta abajo -->
+    <footer>
+        <p style="text-align: center; font-size: 12px; margin-top: 20px; color: #666;">
+            © 2026 - Práctica 3: Hospedaje Web Básico - CONALEP Tepezalá
+        </p>
+    </footer>
+
+</body>
+</html>
